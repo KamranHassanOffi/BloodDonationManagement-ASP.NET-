@@ -1,0 +1,381 @@
+﻿/* =======================
+   RESET & BASE
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background-color: #8b0000; /* Blood red */
+    color: #ffffff;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #b30000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+/* =======================
+   HERO SECTION (FULL WIDTH)
+======================= */
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(139,0,0,0.9), rgba(139,0,0,0.9)), url('../images/blood-bg.jpg') center / cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 40px;
+}
+
+    .hero h1 {
+        font-size: 48px;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        font-size: 18px;
+        margin-bottom: 25px;
+        max-width: 700px;
+    }
+
+    .hero button {
+        padding: 12px 40px;
+        border: none;
+        border-radius: 6px;
+        background: #ffffff;
+        color: #b30000;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+/* =======================
+   SECTION BASE (FULL WIDTH)
+======================= */
+.section {
+    width: 100%;
+    padding: 80px 20px;
+    background: #8b0000;
+}
+
+    .section.dark {
+        background: #660000;
+    }
+
+    .section h2 {
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+/* =======================
+   WHY DONATE – FIXED BACKGROUND
+======================= */
+#why-donate {
+    position: relative;
+    padding: 100px 20px;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('../images/new-bg.jpg') center / cover no-repeat;
+    color: #fff;
+}
+
+    #why-donate::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0,0,0,0.45); /* overlay */
+        z-index: 1;
+    }
+
+    #why-donate > * {
+        position: relative;
+        z-index: 2;
+    }
+
+    /* Feature cards */
+    #why-donate .feature-card {
+        background: rgba(0, 0, 0, 0.45);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        border: 1px solid rgba(255,255,255,0.2);
+        border-radius: 14px;
+        padding: 35px 30px;
+        color: #ffffff;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+        text-align: center;
+    }
+
+        #why-donate .feature-card h3 {
+            color: #ffcccc;
+        }
+
+/* =======================
+   CONTENT CONTAINER (CENTERED)
+======================= */
+#steps {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =======================
+   FORM ELEMENTS
+======================= */
+.input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+}
+
+    .input:focus {
+        outline: 2px solid #ffcccc;
+    }
+
+/* =======================
+   BUTTONS
+======================= */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #ffffff;
+    color: #b30000;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cta-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cta-btn {
+    width: auto;
+    padding: 12px 40px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #ffe6e6;
+}
+
+
+
+/* =======================
+   TABLE (GRIDVIEW)
+======================= */
+.table {
+    width: 100%;
+    margin-top: 20px;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.donor-grid {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.donor-header th {
+    background-color: #8b0000;
+    color: white;
+    text-align: left;
+    padding: 10px;
+    border: 1px solid #000;
+    font-weight: bold;
+}
+
+.donor-row td, .donor-alt-row td {
+    padding: 10px;
+    border: 1px solid #777;
+    color: #000;
+}
+
+.donor-alt-row td {
+    background-color: #f9f9f9;
+}
+
+.donor-grid td:last-child,
+.donor-grid th:last-child {
+    text-align: center;
+}
+
+/* =======================
+   CONTACT SECTION
+======================= */
+#contact p {
+    text-align: center;
+    margin-top: 10px;
+}
+
+    /* ======================
+   FOOTER STYLES
+====================== */
+/* ======================
+   COMPACT DARK FOOTER
+====================== */
+.site-footer {
+    background: linear-gradient(180deg, #1a0000, #0d0000);
+    color: #e6e6e6;
+    padding: 35px 20px 15px;   /* REDUCED HEIGHT */
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;               /* tighter spacing */
+}
+
+.footer-col h3 {
+    margin-bottom: 10px;
+    font-size: 17px;
+    color: #ff9999;
+}
+
+.footer-col p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 6px;      /* tighter list */
+}
+
+.footer-col ul li a {
+    color: #d9d9d9;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.25s;
+}
+
+.footer-col ul li a:hover {
+    color: #ff4d4d;
+}
+
+/* CTA BUTTON – DARKER */
+.footer-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #b30000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: background 0.3s;
+}
+
+.footer-btn:hover {
+    background: #ff3333;
+}
+
+/* BOTTOM BAR – VERY COMPACT */
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 25px;
+    padding-top: 8px;
+    text-align: center;
+    font-size: 12px;
+    color: #bfbfbf;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .site-footer {
+        padding: 30px 15px 12px;
+    }
+
+    .footer-col {
+        text-align: center;
+    }
+
+    .footer-btn {
+        width: 100%;
+    }
+}
+
+
+/* =======================
+   RESPONSIVE (MOBILE)
+======================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav {
+        margin-top: 10px;
+        text-align: center;
+    }
+
+        nav a {
+            margin: 10px;
+            display: inline-block;
+        }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
